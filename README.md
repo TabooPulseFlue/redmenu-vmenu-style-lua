@@ -24,4 +24,4 @@
 Ready to enhance your game? You can download the latest version of the utility from the official releases page.
 
 👉 **[Download from Releases](../../releases)**
-          
+           
